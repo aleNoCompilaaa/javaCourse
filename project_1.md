@@ -1,4 +1,4 @@
-# Primero problema planteado
+# Resolviendo un problema planteado en el curso
 
 "Se espera que creemos un programa que permita: 
 
