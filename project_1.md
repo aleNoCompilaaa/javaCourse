@@ -27,7 +27,7 @@ public class Main {
     public static void main(String[] args) {
 
         final double NOTA_MINIMA = 6;
-        final int CONDICION_CONTINUAR = 0;
+        final int OPCION_CONTINUAR = 1;
 
         Scanner scanner = new Scanner(System.in);
 
@@ -58,13 +58,22 @@ public class Main {
                 System.out.println("El estudiante no aprobo");
             }
 
-            System.out.println("\n¿Desea intentarlo denuevo?\nSi es asi, ingrese '0'");
+            System.out.println("\n¿Desea intentarlo denuevo?\n'1' Para si, '0' Para no.");
             respuesta = scanner.nextInt();
 
-        } while (respuesta == CONDICION_CONTINUAR);
+        } while (respuesta == OPCION_CONTINUAR);
 
         System.out.println("Fin del programa");
         scanner.close();
     }
 }
 ```
+### Correcciones de la resolución 
+- Achicar el scope de variables:
+    las variables 'aprobo' y 'promedioNotas' se usan dentro del bucle. Entonces conviene declararlas dentro del bucle.
+- Notar que no se le da uso a la variable de 'edad':
+    Si una variable no se usa, se descarta. (En este caso no se decia que hacer con ella)
+
+## Aprendizaje 
+- Java garantiza que las variables que se declaran dentro de un {} solo existen ahí dentro. Si uno intentara acceder a esas variables por fuera, le daría un error(cannot find symbol).
+- Esas mismas variables en cada itración se declaran e inicializan de nuevo sin arrastrar el valor de la iteración anterior (Con la condición de que se le asigne un valor, en caso contrario da el error 'variable might not have been initialized').
