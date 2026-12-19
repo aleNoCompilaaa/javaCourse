@@ -10,7 +10,7 @@
 Teniendo en cuenta que el programa tiene que poder permitirnos volver a realizar este proceso."
 
 ## Conocimientos adquiridos hasta hasta el momento
-"Se espera que se pongan en práctica los mismos y no otros" 
+"Se espera que se pongan en práctica los mismos a la hora de resolver el problema y no otros" 
 
 - Variables y constantes
 - Operadores básicos: (aritméticos, lógicos, ternarios, relacionales y de asignación)
